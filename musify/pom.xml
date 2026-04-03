@@ -12,20 +12,8 @@
 	<artifactId>musify</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>musify</name>
-	<description>Spotify clone project for Spring Boot</description>
-	<url/>
-	<licenses>
-		<license/>
-	</licenses>
-	<developers>
-		<developer/>
-	</developers>
-	<scm>
-		<connection/>
-		<developerConnection/>
-		<tag/>
-		<url/>
-	</scm>
+	<description>Full-featured music streaming platform with Spring Boot backend and React frontend</description>
+	<url>https://github.com/sawmikcuet19/musify</url>
 	<properties>
 		<java.version>21</java.version>
 	</properties>
